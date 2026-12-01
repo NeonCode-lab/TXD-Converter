@@ -8,7 +8,7 @@
 ![Kotlin](https://img.shields.io/badge/Kotlin-2.0-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Compose](https://img.shields.io/badge/Jetpack_Compose-Material_3-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
 ![minSdk](https://img.shields.io/badge/minSdk-24-FF8A3D?style=for-the-badge)
-![Versi](https://img.shields.io/badge/Versi-1.2.0-FF8A3D?style=for-the-badge)
+![Versi](https://img.shields.io/badge/Versi-1.2.1-FF8A3D?style=for-the-badge)
 
 **Created with ♡ by Tutorial All Games**
 
@@ -116,7 +116,7 @@ textures.zip
 1. Buka tab **Actions**
 2. Pilih **Build APK** lalu **Run workflow** (juga jalan otomatis tiap push)
 3. Tunggu centang hijau ✅
-4. Unduh artifact **`TXD-Studio-debug`**, isinya `app-debug.apk`
+4. Unduh `TXD-Studio.apk` dari halaman **Releases** (rilis terbaru), atau dari artifact **`TXD-Studio-debug`**
 
 </details>
 
@@ -136,6 +136,7 @@ textures.zip
 ```
 TXD-Converter/
 ├── 📁 .github/workflows/build.yml   ← build APK otomatis
+├── 📁 signing/                      ← kunci tanda tangan tetap (jangan dihapus)
 ├── 📄 update.json                   ← info versi untuk notifikasi update
 └── 📁 app/src/main/
     ├── 📄 AndroidManifest.xml
@@ -170,7 +171,9 @@ TXD-Converter/
 https://youtube.com/shorts/g8K2lDD75SQ?si=N7RGH0Wo9DYhzKpb
 
 ## ❣️Link download
-https://sfl.gl/cbVHx
+[⬇️ Unduh TXD-Studio.apk (versi terbaru)](https://github.com/NeonCode-lab/TXD-Converter/releases/download/latest/TXD-Studio.apk)
+
+Atau buka halaman [Releases](https://github.com/NeonCode-lab/TXD-Converter/releases).
 
 
 <div align="center">

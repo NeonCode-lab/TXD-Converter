@@ -18,7 +18,7 @@ android {
     compileSdk = 35
     defaultConfig {
         applicationId = "com.tutorialallgames.txdstudio"
-        minSdk = 24; targetSdk = 35; versionCode = 4; versionName = "1.2.0"
+        minSdk = 24; targetSdk = 35; versionCode = 5; versionName = "1.2.1"
     }
     signingConfigs {
         create("txd") {
